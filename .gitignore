@@ -1,0 +1,23 @@
+# Ignore frontend completely
+frontend/
+
+# Visual Studio files
+.vs/
+
+# Ignore environment specific settings
+api/appsettings.Development.json
+api/appsettings.Production.json
+
+# Ignore env files
+.env
+
+# Ignore build outputs
+bin/
+obj/
+
+# Ignore user secrets
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
